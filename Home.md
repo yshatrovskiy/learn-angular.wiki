@@ -1,2 +1,2 @@
-Welcome to the learn-angular wiki!
+### Welcome to the learn-angular wiki!
 * Test
